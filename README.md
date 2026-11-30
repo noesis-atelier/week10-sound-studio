@@ -1,6 +1,6 @@
 # Week 10 · Sound Studio
 
-[Open the illustrated guide](https://seathatflowsinourveins.github.io/week10-sound-studio/#unlock) · [Original Week 10 assignment](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Mimi-07#week-10)
+[Open the illustrated guide](https://noesis-atelier.github.io/week10-sound-studio/#unlock) · [Original Week 10 assignment](https://github.com/ITPNYU/ICM-2026-Media/wiki/Homework-Mimi-07#week-10)
 
 A dark, beginner-friendly study desk. The selected code line aligns with its explanation; an interactive silent diagram sits beside the actual p5 preview below. The sticky toolbar names the current lesson, and the preview adjusts to its content within a bounded height. On a phone the paired regions stack, with direct jump buttons. No account is needed to practice here. Use the full p5 editor to sign in and save your own submission sketches.
 
